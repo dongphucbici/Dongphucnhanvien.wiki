@@ -1,0 +1,2 @@
+Đồng phục công ty cổ bẻ màu đen GupGo - một trong những mẫu áo sáng trong, được thiết kế đơn giản nhưng phù hợp với nhiều đối tượng nhân viên trong công ty. 
+Cùng xem mẫu áo này tại:  https://www.bici.vn/p/ao-dong-phuc-nhan-vien-co-be-mau-den.html
