@@ -1,4 +1,4 @@
-Đầu tư đồng phục quán bar cho nhân viên là thực sự cần thiết trong thời điểm kinh doanh như hiện nay. Nếu bạn chưa có đồng phục nhân viên quán bar cho đơn vị của mình, hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
+Đầu tư [đồng phục quán bar](https://github.com/dongphucbici/Dongphucnhanvien/wiki/May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Bar-L%C3%A0-%C4%90i%E1%BB%81u-T%E1%BA%A5t-Y%E1%BA%BFu) cho nhân viên là thực sự cần thiết trong thời điểm kinh doanh như hiện nay. Nếu bạn chưa có đồng phục nhân viên quán bar cho đơn vị của mình, hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
 
 ## Đặt May Đồng Phục Quán Bar Là Điều Tất Yếu
 Khi đặt chân vào quán bar, hẳn điều đầu tiên gây ấn tượng với khách hàng chính là nhờ sự phục vụ và sự chuyên nghiệp thể hiện thông qua những bộ đồng phục nhân viên. Bộ đồng phục nhân viên quán bar bắt mắt thì sẽ ghi điểm trong mắt khách hàng. Vì thế hãy lựa chọn trang phục cho nhân viên quán bar phù hợp để tạo được một thương hiệu hoàn mỹ.
